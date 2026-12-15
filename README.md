@@ -1,4 +1,4 @@
-Malzemeler Üzerinde Isıl Deney Simülasyonu
+Malzemeler Üzerinde Deney Simülasyonu
 
 Bursa Teknik Üniversitesi, Bilgisayar Mühendisliği Bölümü, BLM111 Algoritmalar ve Programlama dersi proje ödevi (2026-2027 Güz).
 
